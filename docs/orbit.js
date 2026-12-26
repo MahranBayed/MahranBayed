@@ -4,7 +4,7 @@ const projects = [
     slug: "waraqlens",
     name: "WaraqLens",
     category: "Plant care",
-    detail: "Identify a plant from a leaf photo and keep track of it in a bilingual garden.",
+    detail: "Check three leaves with the camera, rate each one and compare the results in your plant’s journal.",
     alt: "A bilingual garden listing basil and mint.",
     link: "https://apps.apple.com/us/app/waraqlens-plant-care/id6780795394",
     action: "View on the App Store",
@@ -23,7 +23,7 @@ const projects = [
     slug: "nahllens",
     name: "NahlLens",
     category: "Beekeeping",
-    detail: "Choose a hive and use the camera to scan for signs of Varroa mites.",
+    detail: "Review possible Varroa mites on a hive frame with on-device vision. Save the scan offline and sync it later.",
     alt: "A bilingual hive dashboard prompts the beekeeper to create an apiary.",
     link: "https://apps.apple.com/us/app/nahllens-varroa-scanner/id6780807278",
     action: "View on the App Store",
@@ -56,9 +56,10 @@ const projects = [
     slug: "taxi-helper-driver",
     name: "Taxi Helper Driver",
     category: "Driver app",
-    detail: "The driver companion to Taxi Helper gives the person behind the wheel a separate app.",
+    detail: "The driver edition of Taxi Helper pairs with the passenger app.",
     alt: "The driver app’s yellow cab emblem on its launch screen.",
     format: "jpg",
+    symbol: "steering-wheel",
   },
   {
     slug: "kidzooon",
@@ -182,4 +183,11 @@ function selectProject(index) {
   document.getElementById("linkLabel").textContent = action || (crop ? "View game details" : "View full screenshot");
   document.getElementById("projectLink").href = link || (crop ? "https://mahranbayed.com/apps/#" + slug : file);
 }
-selectProject(0);
+
+// README links can open a specific app without adding a separate page.
+function showLinkedProject() {
+  const index = projects.findIndex(project => project.slug === location.hash.slice(1));
+  selectProject(index < 0 ? 0 : index);
+}
+window.addEventListener("hashchange", showLinkedProject);
+showLinkedProject();
