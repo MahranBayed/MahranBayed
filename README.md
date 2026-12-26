@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-[**13 apps and 2 Swift demos**](https://mahranbayed.github.io/MahranBayed/) · [**Research**](#selected-research) · [**Book a call**](https://calendly.com/mahran-bayed/30min)
+[**13 apps + 2 demos**](https://mahranbayed.github.io/MahranBayed/) · [**Research**](#user-content-selected-research) · [**Book a call**](https://calendly.com/mahran-bayed/30min)
 
 I’m a **Senior iOS Engineer and Team Lead** with 12+ years of experience building iPhone and iPad apps. I work in Swift, SwiftUI and UIKit, lead architecture reviews and help teams ship through the App Store.
 
@@ -71,7 +71,7 @@ For my bachelor’s project at Al-Azhar University–Gaza, I co-developed an iPh
 
 For my master’s thesis, I built a Delphi prototype that used sliding windows to compare passages in Arabic and English with sources it retrieved from the web. I measured precision, recall and granularity on simulated plagiarism cases.
 
-[Read the thesis (PDF)](https://philpapers.org/archive/ALBIPD-2.pdf) · [2018 paper on Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JdpaKBIAAAAJ&citation_for_view=JdpaKBIAAAAJ:9yKSN-GCB0IC)
+[Read the thesis (PDF)](https://philpapers.org/archive/ALBIPD-2.pdf) · [2018 paper](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JdpaKBIAAAAJ&citation_for_view=JdpaKBIAAAAJ:9yKSN-GCB0IC)
 
 ## How I can help
 
