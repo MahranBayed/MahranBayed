@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-[**13 apps + 2 demos**](https://mahranbayed.github.io/MahranBayed/) · [**Research**](#user-content-selected-research) · [**Book a call**](https://calendly.com/mahran-bayed/30min)
+[**App gallery**](https://mahranbayed.github.io/MahranBayed/) · [**ClipTrace**](#user-content-cliptrace) · [**Research**](#user-content-selected-research) · [**Book a call**](https://calendly.com/mahran-bayed/30min)
 
 I’m a **Senior iOS Engineer and Team Lead** with 12+ years of experience building iPhone and iPad apps. I work in Swift, SwiftUI and UIKit, lead architecture reviews and help teams ship through the App Store.
 
@@ -42,6 +42,23 @@ I designed and built the iOS camera flow for a guided three-leaf check. Gardener
 [WaraqLens on the App Store](https://apps.apple.com/us/app/waraqlens-plant-care/id6780795394) · [Preview](https://mahranbayed.github.io/MahranBayed/#waraqlens)
 
 ## Swift projects
+
+### [ClipTrace](https://github.com/MahranBayed/ClipTrace)
+
+I built ClipTrace to find moments in a video using spoken English and on-screen text. In the demo, **“Watering began at midday”** finds **“Drip irrigation started at noon”** at **00:12**. Tap the timestamp to check the original frame.
+
+<p align="center">
+  <a href="https://github.com/MahranBayed/ClipTrace">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/cliptrace.png">
+      <img src="assets/cliptrace.gif" width="600" alt="ClipTrace on iPhone matches “Watering began at midday” to “Drip irrigation started at noon” and jumps to the matching video frame at 00:12.">
+    </picture>
+  </a>
+</p>
+
+The SwiftUI app combines keyword search with sentence embeddings. On supported devices, an AI agent can run one follow-up search and quote the source. The video stays on the device.
+
+[Try the demos](https://github.com/MahranBayed/ClipTrace#try-it-in-xcode) · [Search agent](https://github.com/MahranBayed/ClipTrace/blob/main/Sources/ClipCore/VideoAgent.swift) · [Retrieval tests](https://github.com/MahranBayed/ClipTrace/blob/main/Tests/ClipCoreTests/HybridSearchTests.swift)
 
 ### [TrailQueue](https://github.com/MahranBayed/TrailQueue) · Offline sync
 
