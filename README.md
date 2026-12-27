@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-[**App gallery**](https://mahranbayed.github.io/MahranBayed/) · [**ClipTrace**](#user-content-cliptrace) · [**Release Check Agent**](#user-content-release-check-agent) · [**BuildFootprint**](#user-content-buildfootprint) · [**Research**](#user-content-selected-research) · [**Book a call**](https://calendly.com/mahran-bayed/30min)
+[**App gallery**](https://mahranbayed.github.io/MahranBayed/) · [**ClipTrace**](#user-content-cliptrace) · [**SprintTriage**](#user-content-sprinttriage) · [**Release Check Agent**](#user-content-release-check-agent) · [**BuildFootprint**](#user-content-buildfootprint) · [**Research**](#user-content-selected-research) · [**Book a call**](https://calendly.com/mahran-bayed/30min)
 
 I’m a **Senior iOS Engineer and Team Lead** with 12+ years of experience building iPhone and iPad apps. I work in Swift, SwiftUI and UIKit, lead architecture reviews and help teams ship through the App Store.
 
@@ -59,6 +59,23 @@ I built ClipTrace to find moments in a video using spoken English and on-screen 
 The SwiftUI app combines keyword search with sentence embeddings. On supported devices, an AI agent can run one follow-up search and quote the source. The video stays on the device.
 
 [Try the demos](https://github.com/MahranBayed/ClipTrace#try-it-in-xcode) · [Search agent](https://github.com/MahranBayed/ClipTrace/blob/main/Sources/ClipCore/VideoAgent.swift) · [Retrieval tests](https://github.com/MahranBayed/ClipTrace/blob/main/Tests/ClipCoreTests/HybridSearchTests.swift)
+
+### [SprintTriage](https://github.com/MahranBayed/SprintTriage)
+
+**Six people want dark mode. Two can’t finish setup. Which gets the next three days?** I built SprintTriage to show how I make that call. In this fictional sprint, two reports in English and Arabic point to one VoiceOver blocker.
+
+<p align="center">
+  <a href="https://github.com/MahranBayed/SprintTriage">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/sprinttriage.png">
+      <img src="assets/sprinttriage.gif" width="600" alt="SprintTriage prioritizes a VoiceOver fix, narrows the plan to a one-day investigation and pauses when the test report is missing.">
+    </picture>
+  </a>
+</p>
+
+The SwiftUI app works offline. An optional on-device AI agent groups reports and checks evidence, estimates and existing work. The reviewer can correct a grouping, inspect the sources, approve a local ticket or undo it.
+
+[Try the demo](https://github.com/MahranBayed/SprintTriage#try-it-in-a-minute) · [Product decision](https://github.com/MahranBayed/SprintTriage/blob/main/Docs/Product-decision.md) · [Agent code](https://github.com/MahranBayed/SprintTriage/blob/main/Sources/TriageCore/Planner.swift) · [24-case evaluation](https://github.com/MahranBayed/SprintTriage/blob/main/Docs/Evaluation.md)
 
 ### [Release Check Agent](https://github.com/MahranBayed/ReleaseCheckAgent)
 
