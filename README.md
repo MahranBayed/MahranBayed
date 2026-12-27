@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-[**App gallery**](https://mahranbayed.github.io/MahranBayed/) · [**ClipTrace**](#user-content-cliptrace) · [**Research**](#user-content-selected-research) · [**Book a call**](https://calendly.com/mahran-bayed/30min)
+[**App gallery**](https://mahranbayed.github.io/MahranBayed/) · [**ClipTrace**](#user-content-cliptrace) · [**Release Check Agent**](#user-content-release-check-agent) · [**BuildFootprint**](#user-content-buildfootprint) · [**Research**](#user-content-selected-research) · [**Book a call**](https://calendly.com/mahran-bayed/30min)
 
 I’m a **Senior iOS Engineer and Team Lead** with 12+ years of experience building iPhone and iPad apps. I work in Swift, SwiftUI and UIKit, lead architecture reviews and help teams ship through the App Store.
 
@@ -60,6 +60,49 @@ The SwiftUI app combines keyword search with sentence embeddings. On supported d
 
 [Try the demos](https://github.com/MahranBayed/ClipTrace#try-it-in-xcode) · [Search agent](https://github.com/MahranBayed/ClipTrace/blob/main/Sources/ClipCore/VideoAgent.swift) · [Retrieval tests](https://github.com/MahranBayed/ClipTrace/blob/main/Tests/ClipCoreTests/HybridSearchTests.swift)
 
+### [Release Check Agent](https://github.com/MahranBayed/ReleaseCheckAgent)
+
+**Would you ship a build that passed all five manual checks?** In this iPhone demo, a sync retry saves four notes instead of three. I built a SwiftUI review screen in English and Arabic that shows the duplicate and puts the build on hold.
+
+<p align="center">
+  <a href="https://github.com/MahranBayed/ReleaseCheckAgent">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/release-check-agent.png">
+      <img src="assets/release-check-agent.gif" width="600" alt="Release Check Agent holds build 42 after a duplicate note, requests a missing report and sends build 43 for human review.">
+    </picture>
+  </a>
+</p>
+
+On supported devices, an AI agent can read the test report and suggest a next step. Swift checks the recommendation against the evidence. Only the reviewer can record approval.
+
+[Try the demo](https://github.com/MahranBayed/ReleaseCheckAgent#try-it-in-a-minute) · [Release plan](https://github.com/MahranBayed/ReleaseCheckAgent/blob/main/Docs/Release-plan.md) · [Agent code](https://github.com/MahranBayed/ReleaseCheckAgent/blob/main/Sources/ReviewCore/AIAdvisor.swift) · [Tests](https://github.com/MahranBayed/ReleaseCheckAgent/tree/main/Tests/ReviewCoreTests)
+
+<details>
+<summary>Original Release Check checklist · English and Arabic</summary>
+
+I started with a bilingual checklist. Switch to Arabic and the layout flips right to left. The same items stay checked because both languages share stable IDs.
+
+[Compare both screens](ReleaseCheck/README.md) · [SwiftUI code](ReleaseCheck/Sources/ReleaseCheck/ReleaseCheckView.swift) · [Tests](ReleaseCheck/Tests/ReleaseCheckTests/ChecklistTests.swift)
+
+</details>
+
+### [BuildFootprint](https://github.com/MahranBayed/BuildFootprint)
+
+**Where did 7.7 GB go overnight?** In this sample scan, iOS Simulator poster snapshots grew by **6.8 GB**. The app’s own data used just **20 MB**.
+
+<p align="center">
+  <a href="https://github.com/MahranBayed/BuildFootprint">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/buildfootprint.png">
+      <img src="assets/buildfootprint.gif" width="600" alt="BuildFootprint traces storage growth to simulator snapshots, compares them with app data and counts shared Git storage once across two worktrees.">
+    </picture>
+  </a>
+</p>
+
+I built a native macOS app and command-line tool around one read-only Swift scanner. It compares scans, separates simulator storage from app data and counts shared Git files once across worktrees. Everything runs locally.
+
+[Build the app](https://github.com/MahranBayed/BuildFootprint#build-and-run) · [CLI examples](https://github.com/MahranBayed/BuildFootprint#cli-examples) · [Scanner design and privacy](https://github.com/MahranBayed/BuildFootprint/blob/main/Docs/Decisions.md) · [Tests](https://github.com/MahranBayed/BuildFootprint/tree/main/Tests/FootprintCoreTests)
+
 ### [TrailQueue](https://github.com/MahranBayed/TrailQueue) · Offline sync
 
 A hiker saves a note offline. When the phone reconnects, the server stores it but the reply gets lost. **Can the phone retry without creating a duplicate?**
@@ -67,12 +110,6 @@ A hiker saves a note offline. When the phone reconnects, the server stores it bu
 A Swift actor tracks unconfirmed note IDs, and the simulated server recognizes retries. The tests pause a sync mid-request to check that a new note survives.
 
 [Try the demo](https://github.com/MahranBayed/TrailQueue#try-it) · [Sync code](https://github.com/MahranBayed/TrailQueue/blob/main/Sources/TrailQueue/Notebook.swift) · [Concurrency tests](https://github.com/MahranBayed/TrailQueue/blob/main/Tests/TrailQueueTests/ConcurrencyTests.swift)
-
-### [Release Check](ReleaseCheck/README.md) · Arabic and English
-
-Check three items, then switch to Arabic. The layout flips right to left. **The same three items stay checked.** Each step has a stable ID, so both languages share one set of completed steps.
-
-[Compare both screens](ReleaseCheck/README.md) · [SwiftUI code](ReleaseCheck/Sources/ReleaseCheck/ReleaseCheckView.swift) · [Tests](ReleaseCheck/Tests/ReleaseCheckTests/ChecklistTests.swift)
 
 ## Selected research
 
