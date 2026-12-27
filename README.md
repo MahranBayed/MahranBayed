@@ -189,10 +189,12 @@ For my master’s thesis, I built a Delphi prototype that used sliding windows t
 
 ## How I can help
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/services.png">
-  <img src="assets/services.gif" width="100%" alt="WaraqLens for SwiftUI camera apps, NahlLens for on-device AI, Ostazz for Arabic localization, Kidzooon for testing and launch support, and Reading Bubbles for offline games.">
-</picture>
+<a href="https://mahranbayed.github.io/MahranBayed/watch/?project=services">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/services.png">
+    <img src="assets/services.gif" width="100%" alt="Open the iOS services player. WaraqLens for SwiftUI camera apps, NahlLens for on-device AI, Ostazz for Arabic localization, Kidzooon for testing and launch support, and Reading Bubbles for offline games.">
+  </picture>
+</a>
 
 I build iOS camera features, integrate on-device AI and make apps work offline. I also modernize UIKit screens, adapt layouts for Arabic and English, and help teams test and ship releases.
 

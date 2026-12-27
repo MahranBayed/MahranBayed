@@ -40,10 +40,16 @@ const projects = {
     links: [['SwiftUI code', github + 'MahranBayed/blob/main/ReleaseCheck/Sources/ReleaseCheck/ReleaseCheckView.swift']]
   },
   orbit: {
-    name: 'App gallery', seconds: 17,
+    name: 'App gallery', seconds: 17, size: [810, 403],
     caption: 'App icons orbit an iPhone showing WaraqLens and NahlLens. Choose an icon in the interactive gallery to explore a project.',
     action: ['Open app gallery', '../'],
     links: [['AI playground', '../playground/']]
+  },
+  services: {
+    name: 'iOS services', seconds: 19, size: [860, 244],
+    caption: 'Five apps show how I build SwiftUI camera features, integrate on-device AI, localize apps for Arabic, test releases and develop offline games.',
+    action: ['Book a call', 'https://calendly.com/mahran-bayed/30min'],
+    links: [['App gallery', '../'], ['AI playground', '../playground/']]
   }
 }
 
@@ -76,7 +82,10 @@ $('h1').textContent = project.name
 $('#duration').textContent = project.seconds + ' sec loop'
 $('#caption').textContent = project.caption
 film.alt = project.name + ' walkthrough. ' + project.caption
-if (key === 'orbit') { film.width = 810; film.height = 403 }
+if (project.size) {
+  film.width = project.size[0]
+  film.height = project.size[1]
+}
 $('#action').textContent = project.action[0]
 $('#action').href = project.action[1]
 for (const [title, url] of project.links) {
