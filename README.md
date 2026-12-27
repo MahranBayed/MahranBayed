@@ -49,6 +49,19 @@ I designed and built the iOS camera flow for a guided three-leaf check. Gardener
 
 ## Swift projects
 
+### [AI playground · Try four demos](https://mahranbayed.github.io/MahranBayed/playground/)
+
+Select **Soil moisture** to jump to the reading at **00:08**. Then try a one-day sprint, compare two builds or track down 6.8 GB of simulator growth. All four demos use sample data and run in your browser.
+
+<p align="center">
+  <a href="https://mahranbayed.github.io/MahranBayed/playground/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/ai-playground.png">
+      <img src="assets/ai-playground.gif" width="600" alt="AI playground walkthrough. ClipTrace finds the soil reading, SprintTriage narrows a fix to an investigation, Release Check catches a duplicate note and BuildFootprint traces storage growth to poster snapshots.">
+    </picture>
+  </a>
+</p>
+
 ### [ClipTrace](https://github.com/MahranBayed/ClipTrace)
 
 I built ClipTrace to find moments in a video using spoken English and on-screen text. In the demo, **“Watering began at midday”** finds **“Drip irrigation started at noon”** at **00:12**. Tap the timestamp to check the original frame.
