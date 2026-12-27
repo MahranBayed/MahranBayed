@@ -119,6 +119,32 @@ const demos = {
   releasecheckagent: { repo:'ReleaseCheckAgent', reset:review },
   buildfootprint: { repo:'BuildFootprint', reset:explore },
 }
+
+// Load the walkthrough on demand so visitors can use the demos without downloading it.
+const tour = $('#tour')
+const watch = $('#watch')
+const playTour = $('#play-tour')
+function setPlayback(playing) {
+  tour.querySelector('img').src = playing ? watch.href : 'walkthrough.png'
+  playTour.textContent = playing ? 'Stop GIF' : 'Play GIF'
+  playTour.setAttribute('aria-pressed', String(playing))
+}
+function showTour(playing) {
+  movie.pause()
+  setPlayback(playing)
+  tour.showModal()
+}
+watch.onclick = event => {
+  if (!tour.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+  event.preventDefault()
+  showTour(true)
+}
+playTour.onclick = () => setPlayback(playTour.getAttribute('aria-pressed') !== 'true')
+tour.onclose = () => {
+  tour.querySelector('img').removeAttribute('src')
+  if (location.hash === '#walkthrough') history.replaceState(null, '', location.pathname + location.search)
+  watch.focus({ preventScroll: true })
+}
 for (const section of all('[data-view]')) {
   const id = section.dataset.view
   if (id === 'sprinttriage' || id === 'releasecheckagent') section.onchange = demos[id].reset
@@ -133,6 +159,8 @@ for (const section of all('[data-view]')) {
 }
 function openDemo() {
   const hash = location.hash.slice(1).toLowerCase()
+  if (hash === 'walkthrough' && tour.showModal) showTour(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+  else if (tour.open) tour.close()
   const id = Object.hasOwn(demos, hash) ? hash : 'cliptrace'
   if (id !== 'cliptrace') movie.pause()
   $('header a').href = '../#' + id

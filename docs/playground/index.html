@@ -19,7 +19,20 @@
   </header>
   <main>
     <h1>AI playground</h1>
-    <p class="lead">Try four engineering decisions with sample data. Everything runs in your browser.</p>
+    <div class="intro">
+      <p class="lead">Try four engineering decisions with sample data. Everything runs in your browser.</p>
+      <a id="watch" href="walkthrough.gif" aria-haspopup="dialog">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4Z" fill="currentColor" stroke-width="1"/></svg>
+        Watch the 20-second demo
+      </a>
+    </div>
+    <dialog id="tour" aria-label="AI playground walkthrough">
+      <img width="1040" height="780" alt="ClipTrace finds the soil reading at 00:08. A shorter sprint changes the plan. Build 43 fixes a duplicate note. Simulator posters explain 6.8 GB of growth.">
+      <form method="dialog">
+        <button id="play-tour" type="button">Play GIF</button>
+        <button class="primary" autofocus>Try the demos</button>
+      </form>
+    </dialog>
     <nav aria-label="Interactive demos">
       <a href="#cliptrace" aria-current="page">
         <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4.4Q5 1.6 7.6 3L21 10.8Q22.6 12 21 13.2L7.6 21Q5 22.4 5 19.6Z"/></svg>ClipTrace</a>
