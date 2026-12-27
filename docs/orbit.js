@@ -117,6 +117,48 @@ const projects = [
     alt: "An Arabic letter on a flashcard and three colorful bubbles.",
     crop: [128, 23.2],
   },
+  {
+    slug: "cliptrace",
+    name: "ClipTrace",
+    category: "Video search",
+    detail: "Search a greenhouse video for a soil reading or watering time, then jump to the frame that shows it.",
+    alt: "ClipTrace finds the 32 percent soil moisture reading eight seconds into a video.",
+    link: "./playground/#cliptrace",
+    action: "Search the video",
+    symbol: "video",
+    format: "webp",
+  },
+  {
+    slug: "sprinttriage",
+    name: "SprintTriage",
+    category: "Sprint planning",
+    detail: "See why two VoiceOver reports can outweigh six dark mode requests. Change the time available to plan the fix.",
+    alt: "A three-day plan to restore VoiceOver access to the Continue button.",
+    link: "./playground/#sprinttriage",
+    action: "Plan a sprint",
+    format: "webp",
+  },
+  {
+    slug: "releasecheckagent",
+    name: "ReleaseCheckAgent",
+    category: "Release review",
+    detail: "All five manual checks passed, but a retry saved a note twice. Compare two builds before deciding whether to ship.",
+    alt: "Release Check recommends holding build 42 because it found four notes instead of three.",
+    link: "./playground/#releasecheckagent",
+    action: "Compare builds",
+    format: "webp",
+  },
+  {
+    slug: "buildfootprint",
+    name: "BuildFootprint",
+    category: "macOS storage",
+    detail: "Follow a 7.7 GB increase in a sample Mac scan through Simulator, Xcode and Git worktrees.",
+    alt: "A sample Mac storage scan showing 6.8 GB of growth in Simulator poster snapshots.",
+    link: "./playground/#buildfootprint",
+    action: "Explore a sample scan",
+    symbol: "storage",
+    format: "webp",
+  },
 ];
 
 const preview = document.getElementById("preview");
@@ -132,7 +174,7 @@ const buttons = projects.map((project, index) => {
     : (projects.length - 1 - index) / (projects.length - leftCount - 1);
   const x = 23 - 14 * Math.sin(fraction * Math.PI);
   button.style.left = (left ? x : 100 - x) + "%";
-  button.style.top = (8 + 84 * fraction) + "%";
+  button.style.top = (5 + 90 * fraction) + "%";
   button.type = "button";
   button.setAttribute("aria-label", project.name);
   button.title = project.name;
@@ -140,7 +182,7 @@ const buttons = projects.map((project, index) => {
     button.className = project.symbol;
   } else {
     const icon = document.createElement("img");
-    icon.src = "images/" + project.slug + (project.crop ? ".webp" : ".png");
+    icon.src = "images/" + project.slug + (project.crop || project.format === "webp" ? ".webp" : ".png");
     icon.alt = "";
     button.append(icon);
   }
@@ -173,7 +215,9 @@ function selectProject(index) {
   preview.style.width = (crop?.[0] ?? 100) + "%";
   preview.style.top = -(crop?.[1] ?? 0) + "%";
   // Older phones and Swift previews have different proportions. Show them in full.
-  preview.parentElement.classList.toggle("fit", !!projects[index].symbol || slug.startsWith("taxi-helper"));
+  preview.closest(".phone").classList.toggle("desktop", slug === "buildfootprint");
+  const fit = ["trailqueue", "release-check", "buildfootprint"].includes(slug) || slug.startsWith("taxi-helper");
+  preview.parentElement.classList.toggle("fit", fit);
   preview.parentElement.classList.toggle("has-island", slug === "bubble-detectives");
 
   title.textContent = name;

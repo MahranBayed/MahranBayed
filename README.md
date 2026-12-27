@@ -1,13 +1,19 @@
+# Mahran Bayed
+
+**Senior iOS Engineer & Team Lead | On-Device AI, Agentic Systems & Product Engineering**
+
+I’ve spent 12+ years building iPhone and iPad apps. I work in Swift, SwiftUI and UIKit, lead architecture reviews and help teams decide what to build next and when to ship to the App Store.
+
+[**Book a call**](https://calendly.com/mahran-bayed/30min) · [App gallery](https://mahranbayed.github.io/MahranBayed/) · [Swift projects](#user-content-swift-projects) · [Research](#user-content-mobile-ai-research)
+
+[**Try the AI playground**](https://mahranbayed.github.io/MahranBayed/playground/) · Search a video, plan a sprint, review a release or trace disk usage. The demos use indexed captions and local rules. The native apps show where on-device models fit.
+
 <a href="https://mahranbayed.github.io/MahranBayed/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/orbit.png">
     <img src="assets/orbit.gif" width="100%" alt="Mahran Bayed, Senior iOS Engineer and Team Lead. Twelve app icons orbit an iPhone showing WaraqLens and NahlLens. Explore the interactive portfolio.">
   </picture>
 </a>
-
-[**App gallery**](https://mahranbayed.github.io/MahranBayed/) · [**ClipTrace**](#user-content-cliptrace) · [**SprintTriage**](#user-content-sprinttriage) · [**Release Check Agent**](#user-content-release-check-agent) · [**BuildFootprint**](#user-content-buildfootprint) · [**Research**](#user-content-selected-research) · [**Book a call**](https://calendly.com/mahran-bayed/30min)
-
-I’m a **Senior iOS Engineer and Team Lead** with 12+ years of experience building iPhone and iPad apps. I work in Swift, SwiftUI and UIKit, lead architecture reviews and help teams ship through the App Store.
 
 ## Apps built for the field
 
@@ -58,11 +64,11 @@ I built ClipTrace to find moments in a video using spoken English and on-screen 
 
 The SwiftUI app combines keyword search with sentence embeddings. On supported devices, an AI agent can run one follow-up search and quote the source. The video stays on the device.
 
-[Try the demos](https://github.com/MahranBayed/ClipTrace#try-it-in-xcode) · [Search agent](https://github.com/MahranBayed/ClipTrace/blob/main/Sources/ClipCore/VideoAgent.swift) · [Retrieval tests](https://github.com/MahranBayed/ClipTrace/blob/main/Tests/ClipCoreTests/HybridSearchTests.swift)
+[Browser demo](https://mahranbayed.github.io/MahranBayed/playground/#cliptrace) · [Run in Xcode](https://github.com/MahranBayed/ClipTrace#try-it-in-xcode) · [Search agent](https://github.com/MahranBayed/ClipTrace/blob/main/Sources/ClipCore/VideoAgent.swift) · [Retrieval tests](https://github.com/MahranBayed/ClipTrace/blob/main/Tests/ClipCoreTests/HybridSearchTests.swift)
 
 ### [SprintTriage](https://github.com/MahranBayed/SprintTriage)
 
-**Six people want dark mode. Two can’t finish setup. Which gets the next three days?** I built SprintTriage to show how I make that call. In this fictional sprint, two reports in English and Arabic point to one VoiceOver blocker.
+**Six people want dark mode. Two can’t finish setup. Which gets the next three days?** In this fictional sprint, I’d fix the VoiceOver issue first so people can finish setup in either language. With just one day, I’d reproduce the issue and write a failing test.
 
 <p align="center">
   <a href="https://github.com/MahranBayed/SprintTriage">
@@ -75,7 +81,7 @@ The SwiftUI app combines keyword search with sentence embeddings. On supported d
 
 The SwiftUI app works offline. An optional on-device AI agent groups reports and checks evidence, estimates and existing work. The reviewer can correct a grouping, inspect the sources, approve a local ticket or undo it.
 
-[Try the demo](https://github.com/MahranBayed/SprintTriage#try-it-in-a-minute) · [Product decision](https://github.com/MahranBayed/SprintTriage/blob/main/Docs/Product-decision.md) · [Agent code](https://github.com/MahranBayed/SprintTriage/blob/main/Sources/TriageCore/Planner.swift) · [24-case evaluation](https://github.com/MahranBayed/SprintTriage/blob/main/Docs/Evaluation.md)
+[Browser demo](https://mahranbayed.github.io/MahranBayed/playground/#sprinttriage) · [Run in Xcode](https://github.com/MahranBayed/SprintTriage#try-it-in-a-minute) · [Product decision](https://github.com/MahranBayed/SprintTriage/blob/main/Docs/Product-decision.md) · [Agent code](https://github.com/MahranBayed/SprintTriage/blob/main/Sources/TriageCore/Planner.swift) · [24-case evaluation](https://github.com/MahranBayed/SprintTriage/blob/main/Docs/Evaluation.md)
 
 ### [Release Check Agent](https://github.com/MahranBayed/ReleaseCheckAgent)
 
@@ -92,7 +98,7 @@ The SwiftUI app works offline. An optional on-device AI agent groups reports and
 
 On supported devices, an AI agent can read the test report and suggest a next step. Swift checks the recommendation against the evidence. Only the reviewer can record approval.
 
-[Try the demo](https://github.com/MahranBayed/ReleaseCheckAgent#try-it-in-a-minute) · [Release plan](https://github.com/MahranBayed/ReleaseCheckAgent/blob/main/Docs/Release-plan.md) · [Agent code](https://github.com/MahranBayed/ReleaseCheckAgent/blob/main/Sources/ReviewCore/AIAdvisor.swift) · [Tests](https://github.com/MahranBayed/ReleaseCheckAgent/tree/main/Tests/ReviewCoreTests)
+[Browser demo](https://mahranbayed.github.io/MahranBayed/playground/#releasecheckagent) · [Run in Xcode](https://github.com/MahranBayed/ReleaseCheckAgent#try-it-in-a-minute) · [Release plan](https://github.com/MahranBayed/ReleaseCheckAgent/blob/main/Docs/Release-plan.md) · [Agent code](https://github.com/MahranBayed/ReleaseCheckAgent/blob/main/Sources/ReviewCore/AIAdvisor.swift) · [Tests](https://github.com/MahranBayed/ReleaseCheckAgent/tree/main/Tests/ReviewCoreTests)
 
 <details>
 <summary>Original Release Check checklist · English and Arabic</summary>
@@ -118,7 +124,7 @@ I started with a bilingual checklist. Switch to Arabic and the layout flips righ
 
 I built a native macOS app and command-line tool around one read-only Swift scanner. It compares scans, separates simulator storage from app data and counts shared Git files once across worktrees. Everything runs locally.
 
-[Build the app](https://github.com/MahranBayed/BuildFootprint#build-and-run) · [CLI examples](https://github.com/MahranBayed/BuildFootprint#cli-examples) · [Scanner design and privacy](https://github.com/MahranBayed/BuildFootprint/blob/main/Docs/Decisions.md) · [Tests](https://github.com/MahranBayed/BuildFootprint/tree/main/Tests/FootprintCoreTests)
+[Browser demo](https://mahranbayed.github.io/MahranBayed/playground/#buildfootprint) · [Build the app](https://github.com/MahranBayed/BuildFootprint#build-and-run) · [CLI examples](https://github.com/MahranBayed/BuildFootprint#cli-examples) · [Scanner design and privacy](https://github.com/MahranBayed/BuildFootprint/blob/main/Docs/Decisions.md) · [Tests](https://github.com/MahranBayed/BuildFootprint/tree/main/Tests/FootprintCoreTests)
 
 ### [TrailQueue](https://github.com/MahranBayed/TrailQueue) · Offline sync
 
@@ -127,6 +133,15 @@ A hiker saves a note offline. When the phone reconnects, the server stores it bu
 A Swift actor tracks unconfirmed note IDs, and the simulated server recognizes retries. The tests pause a sync mid-request to check that a new note survives.
 
 [Try the demo](https://github.com/MahranBayed/TrailQueue#try-it) · [Sync code](https://github.com/MahranBayed/TrailQueue/blob/main/Sources/TrailQueue/Notebook.swift) · [Concurrency tests](https://github.com/MahranBayed/TrailQueue/blob/main/Tests/TrailQueueTests/ConcurrencyTests.swift)
+
+## Mobile AI Research
+
+Can a phone find the right evidence and interpret it correctly? I tested video retrieval and on-device inference separately using synthetic examples on a Mac.
+
+- In [**ClipTrace**](https://github.com/MahranBayed/ClipTrace#pilot-results), I compared three ways to select frames for text recognition and checked whether the first search result landed in the right scene. Checking small areas caught a one-second change from 32% to 38% that averaging across the frame missed.
+- In [**SprintTriage**](https://github.com/MahranBayed/SprintTriage/blob/main/Docs/Evaluation.md), I compared ranking by popularity, Swift rules and an on-device model across 24 cases. I checked decisions, missed accessibility blockers and citations. Twice, the model cited a report of successful navigation as evidence of a blocker.
+
+For future PhD research, I’d like to study when a phone has enough evidence to answer. My [proposed iPhone study](https://github.com/MahranBayed/ClipTrace/blob/main/Docs/Study.md) would measure missed events, unsupported answers, latency, memory and energy use on unseen videos.
 
 ## Selected research
 
