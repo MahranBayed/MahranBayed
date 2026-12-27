@@ -8,10 +8,10 @@ I’ve spent 12+ years building iPhone and iPad apps. I work in Swift, SwiftUI a
 
 [**Try the AI playground**](https://mahranbayed.github.io/MahranBayed/playground/) · Search a video, plan a sprint, review a release or trace disk usage. The demos use indexed captions and local rules. The native apps show where on-device models fit.
 
-<a href="https://mahranbayed.github.io/MahranBayed/">
+<a href="https://mahranbayed.github.io/MahranBayed/watch/?project=orbit">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/orbit.png">
-    <img src="assets/orbit.gif" width="100%" alt="Mahran Bayed, Senior iOS Engineer and Team Lead. Twelve app icons orbit an iPhone showing WaraqLens and NahlLens. Explore the interactive portfolio.">
+    <img src="assets/orbit.gif" width="100%" alt="Open the app gallery player. Twelve app icons orbit an iPhone showing WaraqLens and NahlLens.">
   </picture>
 </a>
 
@@ -22,7 +22,7 @@ I’ve spent 12+ years building iPhone and iPad apps. I work in Swift, SwiftUI a
 I worked on the camera and on-device vision features that help beekeepers inspect a hive frame. They can adjust the confidence threshold, review possible Varroa mites on screen and save the scan to that hive’s history. Inspections work offline and sync when the connection returns.
 
 <p align="center">
-  <a href="https://mahranbayed.github.io/MahranBayed/#nahllens">
+  <a href="https://mahranbayed.github.io/MahranBayed/watch/?project=nahllens">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/nahllens.png">
       <img src="assets/nahllens.gif" width="600" alt="NahlLens on iPhone. Choose a hive, scan a frame for possible Varroa mites and review the hive’s inspection history.">
@@ -37,7 +37,7 @@ I worked on the camera and on-device vision features that help beekeepers inspec
 I designed and built the iOS camera flow for a guided three-leaf check. Gardeners rate each leaf and save the results in a journal for that plant. They can compare earlier checks and see care suggestions based on the latest entry.
 
 <p align="center">
-  <a href="https://mahranbayed.github.io/MahranBayed/#waraqlens">
+  <a href="https://mahranbayed.github.io/MahranBayed/watch/?project=waraqlens">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/waraqlens.png">
       <img src="assets/waraqlens.gif" width="600" alt="WaraqLens on iPhone. Pick a plant, rate three leaves and compare the results with earlier journal entries.">
@@ -54,7 +54,7 @@ I designed and built the iOS camera flow for a guided three-leaf check. Gardener
 Select **Soil moisture** to jump to the reading at **00:08**. Then try a one-day sprint, compare two builds or track down 6.8 GB of simulator growth. All four demos use sample data and run in your browser.
 
 <p align="center">
-  <a href="https://mahranbayed.github.io/MahranBayed/playground/">
+  <a href="https://mahranbayed.github.io/MahranBayed/playground/#walkthrough">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/ai-playground.png">
       <img src="assets/ai-playground.gif" width="600" alt="AI playground walkthrough. ClipTrace finds the soil reading, SprintTriage narrows a fix to an investigation, Release Check catches a duplicate note and BuildFootprint traces storage growth to poster snapshots.">
@@ -67,7 +67,7 @@ Select **Soil moisture** to jump to the reading at **00:08**. Then try a one-day
 I built ClipTrace to find moments in a video using spoken English and on-screen text. In the demo, **“Watering began at midday”** finds **“Drip irrigation started at noon”** at **00:12**. Tap the timestamp to check the original frame.
 
 <p align="center">
-  <a href="https://github.com/MahranBayed/ClipTrace">
+  <a href="https://mahranbayed.github.io/MahranBayed/watch/?project=cliptrace">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/cliptrace.png">
       <img src="assets/cliptrace.gif" width="600" alt="ClipTrace on iPhone matches “Watering began at midday” to “Drip irrigation started at noon” and jumps to the matching video frame at 00:12.">
@@ -84,7 +84,7 @@ The SwiftUI app combines keyword search with sentence embeddings. On supported d
 **Six people want dark mode. Two can’t finish setup. Which gets the next three days?** In this fictional sprint, I’d fix the VoiceOver issue first so people can finish setup in either language. With just one day, I’d reproduce the issue and write a failing test.
 
 <p align="center">
-  <a href="https://github.com/MahranBayed/SprintTriage">
+  <a href="https://mahranbayed.github.io/MahranBayed/watch/?project=sprinttriage">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/sprinttriage.png">
       <img src="assets/sprinttriage.gif" width="600" alt="SprintTriage prioritizes a VoiceOver fix, narrows the plan to a one-day investigation and pauses when the test report is missing.">
@@ -101,7 +101,7 @@ The SwiftUI app works offline. An optional on-device AI agent groups reports and
 **Would you ship a build that passed all five manual checks?** In this iPhone demo, a sync retry saves four notes instead of three. I built a SwiftUI review screen in English and Arabic that shows the duplicate and puts the build on hold.
 
 <p align="center">
-  <a href="https://github.com/MahranBayed/ReleaseCheckAgent">
+  <a href="https://mahranbayed.github.io/MahranBayed/watch/?project=release-check-agent">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/release-check-agent.png">
       <img src="assets/release-check-agent.gif" width="600" alt="Release Check Agent holds build 42 after a duplicate note, requests a missing report and sends build 43 for human review.">
@@ -113,21 +113,27 @@ On supported devices, an AI agent can read the test report and suggest a next st
 
 [Browser demo](https://mahranbayed.github.io/MahranBayed/playground/#releasecheckagent) · [Run in Xcode](https://github.com/MahranBayed/ReleaseCheckAgent#try-it-in-a-minute) · [Release plan](https://github.com/MahranBayed/ReleaseCheckAgent/blob/main/Docs/Release-plan.md) · [Agent code](https://github.com/MahranBayed/ReleaseCheckAgent/blob/main/Sources/ReviewCore/AIAdvisor.swift) · [Tests](https://github.com/MahranBayed/ReleaseCheckAgent/tree/main/Tests/ReviewCoreTests)
 
-<details>
-<summary>Original Release Check checklist · English and Arabic</summary>
+### [Release Check](ReleaseCheck/README.md) · English and Arabic
 
-I started with a bilingual checklist. Switch to Arabic and the layout flips right to left. The same items stay checked because both languages share stable IDs.
+I built this five-step SwiftUI checklist before Release Check Agent. Switch to Arabic and the layout flips right to left. The same items stay checked because both languages share stable IDs.
+
+<p align="center">
+  <a href="https://mahranbayed.github.io/MahranBayed/watch/?project=release-check">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/docs/watch/media/release-check.png">
+      <img src="docs/watch/media/release-check.gif" width="600" alt="Release Check switches to Arabic with two items checked. After the user clears Offline mode and returns to English, Fresh install stays checked.">
+    </picture>
+  </a>
+</p>
 
 [Compare both screens](ReleaseCheck/README.md) · [SwiftUI code](ReleaseCheck/Sources/ReleaseCheck/ReleaseCheckView.swift) · [Tests](ReleaseCheck/Tests/ReleaseCheckTests/ChecklistTests.swift)
-
-</details>
 
 ### [BuildFootprint](https://github.com/MahranBayed/BuildFootprint)
 
 **Where did 7.7 GB go overnight?** In this sample scan, iOS Simulator poster snapshots grew by **6.8 GB**. The app’s own data used just **20 MB**.
 
 <p align="center">
-  <a href="https://github.com/MahranBayed/BuildFootprint">
+  <a href="https://mahranbayed.github.io/MahranBayed/watch/?project=buildfootprint">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/buildfootprint.png">
       <img src="assets/buildfootprint.gif" width="600" alt="BuildFootprint traces storage growth to simulator snapshots, compares them with app data and counts shared Git storage once across two worktrees.">
@@ -142,6 +148,15 @@ I built a native macOS app and command-line tool around one read-only Swift scan
 ### [TrailQueue](https://github.com/MahranBayed/TrailQueue) · Offline sync
 
 A hiker saves a note offline. When the phone reconnects, the server stores it but the reply gets lost. **Can the phone retry without creating a duplicate?**
+
+<p align="center">
+  <a href="https://mahranbayed.github.io/MahranBayed/watch/?project=trailqueue">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/docs/watch/media/trailqueue.png">
+      <img src="docs/watch/media/trailqueue.gif" width="600" alt="TrailQueue retries a note after losing the server reply. The pending count drops from one to zero and the server still has exactly three notes.">
+    </picture>
+  </a>
+</p>
 
 A Swift actor tracks unconfirmed note IDs, and the simulated server recognizes retries. The tests pause a sync mid-request to check that a new note survives.
 
