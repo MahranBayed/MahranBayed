@@ -1,0 +1,62 @@
+:root {
+  color-scheme:dark;
+  --teal:#5bf3da;
+  --line:#42607a;
+  --navy:#061322;
+  font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  color:#f6f9ff;
+  background:var(--navy);
+}
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body {
+  margin:0;
+  min-height:100svh;
+  background:radial-gradient(ellipse at 50% 30%,#0a354466,transparent 65%),
+    linear-gradient(#538da218 1px,transparent 1px),linear-gradient(90deg,#538da218 1px,transparent 1px);
+  background-size:auto,23px 23px,23px 23px;
+}
+main { width:min(94%,820px); margin:auto; padding:clamp(12px,2.8vh,28px) 0 30px }
+header,.controls,footer,nav,a,button,label { display:flex; align-items:center }
+header,.controls { justify-content:space-between; gap:8px }
+header { margin-bottom:clamp(14px,2.8vh,28px) }
+a,button,select { font:inherit; font-weight:600; min-height:44px; color:inherit; cursor:pointer }
+a,button { gap:9px; text-decoration:none }
+.brand { font-weight:700; font-size:1.15rem; letter-spacing:-.035em }
+.brand img { border-radius:10px }
+label { position:relative }
+select { appearance:none; background:#0b2136; border:1px solid var(--line); padding:0 38px 0 14px; border-radius:10px; font-size:.94rem }
+svg { width:1.3em; height:1.3em; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; fill:none }
+label svg { position:absolute; right:10px; pointer-events:none; color:var(--teal); width:17px }
+section { background:#091d30; border:1px solid #7591a9; border-radius:18px; overflow:hidden }
+.screen { display:grid; place-items:center; background:#051527 }
+#film,#problem { grid-area:1/1 }
+#film { display:block; width:100%; height:auto; max-height:max(245px,calc(100svh - 263px)); object-fit:contain }
+#problem { background:#091d30; padding:16px; border-radius:12px; margin:0 }
+.controls { border-top:1px solid var(--line); padding:12px clamp(12px,3vw,22px) }
+#toggle { background:none; padding:0 4px; border:0; color:var(--teal) }
+#action { color:var(--navy); background:var(--teal); padding:0 18px; border-radius:10px; justify-content:center }
+#action:hover { background:#baffed }
+footer { flex-wrap:wrap; gap:4px 12px; padding:18px 4px 0 }
+h1 { font-size:clamp(1.3rem,3vw,1.6rem); letter-spacing:-.035em; margin:0 }
+#duration { color:var(--teal); font-size:.9rem; font-variant-numeric:tabular-nums }
+#caption { color:#c0cde1; text-wrap:pretty; margin:0; width:100% }
+nav { flex-wrap:wrap; gap:0 24px }
+nav a,#direct { color:var(--teal) }
+nav a:hover,#direct:hover,#toggle:hover,.brand:hover { text-decoration:underline; text-underline-offset:4px }
+:focus-visible { outline:3px solid white; outline-offset:3px }
+@media (max-width:520px) {
+  main { padding-top:16px }
+  .brand { font-size:1rem; line-height:1.1 }
+  .brand img { width:30px; height:30px }
+  select { max-width:52vw; font-size:.875rem; padding-inline:10px 29px }
+  label svg { right:8px }
+  #action { padding-inline:13px }
+  .controls { font-size:.94rem; padding:9px 11px }
+  nav { gap:0 15px; font-size:.94rem }
+}
+@media (max-width:365px) {
+  .brand img { display:none }
+  select { max-width:58vw; font-size:.8rem }
+  .controls { font-size:.88rem }
+}

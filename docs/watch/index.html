@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#061322">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Watch Mahran Bayed’s iOS and macOS project demos, try the examples and explore the Swift code.">
+  <title>Project walkthroughs · Mahran Bayed</title>
+  <link rel="icon" href="../playground/mark.svg">
+  <link rel="stylesheet" href="player.css">
+  <script src="player.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="../" class="brand"><img width="36" height="36" src="../playground/mark.svg" alt="">Mahran Bayed</a>
+      <label>
+        <select id="projects" aria-label="Choose a walkthrough"></select>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg>
+      </label>
+    </header>
+    <noscript>Enable JavaScript for playback controls or <a href="../">open the app gallery</a>.</noscript>
+    <section aria-label="Walkthrough player" hidden>
+      <div class="screen">
+        <img id="film" alt="" width="1040" height="780">
+        <p id="problem" role="alert" hidden>Playback failed. <a id="direct">Open the GIF</a></p>
+      </div>
+      <div class="controls">
+        <button id="toggle" type="button" aria-controls="film">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path id="symbol" fill="currentColor" stroke="none"/></svg>
+          <span id="state"></span>
+        </button>
+        <a id="action"></a>
+      </div>
+    </section>
+    <footer hidden>
+      <h1></h1>
+      <span id="duration"></span>
+      <p id="caption"></p>
+      <nav aria-label="Project resources"></nav>
+    </footer>
+  </main>
+</body>
+</html>
