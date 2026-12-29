@@ -13,8 +13,8 @@ const projects = {
     'A VoiceOver bug blocks setup. See how a shorter sprint and a missing test report change the plan.', 'sprinttriage'),
   'release-check-agent': interactive('Release Check Agent', 'ReleaseCheckAgent', 10,
     'Build 42 saves a note twice after a retry. Build 43 saves three notes once each and goes to a human reviewer.', 'release-check-agent'),
-  buildfootprint: interactive('BuildFootprint', 'BuildFootprint', 11,
-    'In a sample Mac storage report, simulator poster snapshots grew by 6.8 GB while app data stayed at 20 MB.', 'buildfootprint'),
+  buildfootprint: interactive('BuildFootprint', 'BuildFootprint', 16,
+    'Check RAM and disk space on a sample Mac, trace 6.8 GB of growth to simulator posters and review Xcode build files without deleting anything.', 'buildfootprint'),
   waraqlens: {
     name: 'WaraqLens', seconds: 10,
     caption: 'Check three leaves, rate each one and compare today’s results with earlier journal entries.',

@@ -136,12 +136,12 @@ I built this five-step SwiftUI checklist before Release Check Agent. Switch to A
   <a href="https://mahranbayed.github.io/MahranBayed/watch/?project=buildfootprint">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MahranBayed/MahranBayed/main/assets/buildfootprint.png">
-      <img src="assets/buildfootprint.gif" width="600" alt="BuildFootprint traces storage growth to simulator snapshots, compares them with app data and counts shared Git storage once across two worktrees.">
+      <img src="assets/buildfootprint.gif" width="600" alt="Open the BuildFootprint player. A sample Mac shows memory and disk readings, 6.8 GB of simulator snapshot growth and a read-only review of Xcode build files.">
     </picture>
   </a>
 </p>
 
-I built a native macOS app and command-line tool around one read-only Swift scanner. It compares scans, separates simulator storage from app data and counts shared Git files once across worktrees. Everything runs locally.
+I built a native macOS app and CLI around one read-only Swift scanner. The dashboard shows memory pressure, swap and disk space without a folder scan. Cleanup review lets you inspect build caches, simulators and Git worktrees before deciding what to keep.
 
 [Browser demo](https://mahranbayed.github.io/MahranBayed/playground/#buildfootprint) · [Build the app](https://github.com/MahranBayed/BuildFootprint#build-and-run) · [CLI examples](https://github.com/MahranBayed/BuildFootprint#cli-examples) · [Scanner design and privacy](https://github.com/MahranBayed/BuildFootprint/blob/main/Docs/Decisions.md) · [Tests](https://github.com/MahranBayed/BuildFootprint/tree/main/Tests/FootprintCoreTests)
 
